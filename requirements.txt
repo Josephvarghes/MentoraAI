@@ -1,0 +1,20 @@
+fastapi
+uvicorn[standard]
+langchain
+chromadb
+openai           # optional if using OpenAI APIs
+whisper          # optional local Whisper (if using pip install openai-whisper or whisperx)
+transformers     # optional (for emotion classifier)
+torch            # if using local models
+pydantic
+python-multipart
+requests
+aiofiles
+soundfile
+elevenlabs       
+pdfplumber
+tqdm 
+langchain>=0.2.15,<0.3.0
+langchain-community>=0.2.16,<0.3.0
+langchain-openai>=0.1.20,<0.2.0
+langchain-huggingface

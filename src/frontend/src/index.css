@@ -1,0 +1,19 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --farm-green: #2e7d32;
+  --earth-brown: #5d4037;
+  --sun-yellow: #ffc107;
+  --soil-beige: #d7ccc8;
+  --sky-blue: #64b5f6;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
