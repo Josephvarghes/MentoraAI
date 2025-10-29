@@ -1,3 +1,4 @@
 ai_tutor 
 src/backend/__pycache__ 
-src/backend/chroma_db
+src/backend/chroma_db 
+.env
